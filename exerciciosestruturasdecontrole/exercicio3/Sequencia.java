@@ -51,7 +51,7 @@ public class Sequencia {
     }
 
     public void geraSequencia(){
-        for(int i = inicio;i <= fim; i++){
+        for(int i = fim;i >= inicio; i--){
             if("par".equals(tipo) && i % 2 == 0) {
                 System.out.println(i);
             }
